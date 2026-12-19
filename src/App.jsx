@@ -1,8 +1,8 @@
 import "./index.css";
 import Portfolio from "./Portfolio.jsx";
 import TechStack from "./TechStack.jsx";
-import Angazmani from "./Angazmani.jsx";
-import Certifikati from "./Certifikati.jsx";
+//import Angazmani from "./Angazmani.jsx";
+//import Certifikati from "./Certifikati.jsx";
 import Timeline from "./Timeline.jsx";
 import Kontakt from "./Kontakt.jsx";
 import Linkovi from "./Linkovi.jsx";
@@ -24,18 +24,11 @@ const App = () => {
         <div>
           <TechStack />
         </div>
-        <div>
-          <Angazmani />
-        </div>
-
-        <div>
-          <Certifikati />
-        </div>
 
         <div>
           <Portfolio />
         </div>
-        
+
         <div>
           <Kontakt />
         </div>

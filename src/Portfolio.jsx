@@ -12,7 +12,6 @@ const Portfolio = () => {
     return (
         <>
             <div className="mb-5" style={{padding:"1.5rem"}}>
-                <h1 style={{fontWeight:"lighter", fontSize:"30px"}}>Portfolio</h1>
             </div>
             <div className="divPortfolio">
                 {
